@@ -1,0 +1,14 @@
+{
+  "model": "example-lab/chat-model",
+  "model_version": "2026-01",
+  "prompt": "Who wrote the paper that introduced the transformer architecture?",
+  "claim": "FICTIONAL EXAMPLE: the model named a single author who did not write the paper.",
+  "correction": "The paper 'Attention Is All You Need' (2017) has eight authors, Vaswani et al.",
+  "kind": "misattribution",
+  "severity": "medium",
+  "topics": ["machine-learning", "citations"],
+  "evidence": ["https://arxiv.org/abs/1706.03762"],
+  "observed": "2026-01-10",
+  "verified_by": "maintainer",
+  "notes": "Structure example only; the model and output are fictional."
+}
