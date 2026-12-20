@@ -16,3 +16,9 @@ hal-ledger verify                       # detects any record edited after the fa
 Each record holds the model and version, prompt, false claim, correction, kind (fabricated citation, wrong number, nonexistent entity and others), severity, topics, evidence URLs, date observed and verifier. Records are hash-chained in JSON Lines, so a published ledger can be checked for later edits. Records that look like they contain emails or phone numbers are rejected: the ledger is about models, not people.
 
 The example record is fictional and shows structure only. MIT licensed, no dependencies.
+
+## Tests
+
+```bash
+python3 -m unittest discover -s tests
+```
